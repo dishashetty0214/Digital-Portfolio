@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500">
+  <text x="40" y="60" font-size="24" font-family="Segoe UI" fill="rgba(0,0,0,0.25)">PYTHONIST</text>
+  <text x="200" y="100" font-size="20" font-family="Segoe UI" fill="rgba(0,0,0,0.2)" transform="rotate(-15 200,100)">PYTHONIST</text>
+  <text x="120" y="220" font-size="26" font-family="Segoe UI" fill="rgba(0,0,0,0.3)" transform="rotate(10 120,220)">PYTHONIST</text>
+  <text x="300" y="180" font-size="18" font-family="Segoe UI" fill="rgba(0,0,0,0.22)" transform="rotate(-25 300,180)">PYTHONIST</text>
+  <text x="80" y="350" font-size="22" font-family="Segoe UI" fill="rgba(0,0,0,0.28)" transform="rotate(30 80,350)">PYTHONIST</text>
+  <text x="350" y="400" font-size="24" font-family="Segoe UI" fill="rgba(0,0,0,0.2)" transform="rotate(-12 350,400)">PYTHONIST</text>
+</svg>
